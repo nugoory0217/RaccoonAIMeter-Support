@@ -1,0 +1,54 @@
+name: Bug report · 버그 신고
+description: Report unexpected behavior · 예상과 다른 동작을 알려 주세요.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Public issue.** Do not share credentials, logs, prompts or personal information.
+        **공개 게시물입니다.** 인증 정보, 로그, 프롬프트, 개인정보는 제외해 주세요.
+  - type: input
+    id: version
+    attributes:
+      label: App version · 앱 버전
+      placeholder: "1.04"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version and build · Windows 버전 및 빌드
+      description: Run winver and enter only the version and build. winver에서 버전과 빌드 번호만 확인해 주세요.
+  - type: dropdown
+    id: edge
+    attributes:
+      label: Taskbar position · 작업 표시줄 위치
+      options:
+        - Bottom · 아래
+        - Top · 위
+        - Left · 왼쪽
+        - Right · 오른쪽
+  - type: input
+    id: scale
+    attributes:
+      label: Display scale · 화면 배율
+      placeholder: "125%"
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce · 재현 순서
+      placeholder: "1. Right-click the widget… / 위젯을 우클릭한 후…"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened? · 실제 동작
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect? · 기대한 동작
+    validations:
+      required: true

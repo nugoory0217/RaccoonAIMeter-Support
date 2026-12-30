@@ -1,0 +1,21 @@
+name: Feature request · 기능 제안
+description: Suggest an improvement · 필요한 기능을 알려 주세요.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Public issue.** Leave out personal data, prompts, session logs and credentials.
+        **공개 게시물입니다.** 개인정보, 프롬프트, 세션 로그, 인증 정보는 제외해 주세요.
+  - type: textarea
+    id: need
+    attributes:
+      label: What problem would this solve? · 어떤 불편이 있나요?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested behavior · 원하는 동작
+    validations:
+      required: true
